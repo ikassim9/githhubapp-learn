@@ -1,1 +1,1 @@
-Github app learning
+This is used to learn Github app using the quick start guide documention
